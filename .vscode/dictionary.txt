@@ -93,6 +93,7 @@ mscoree
 mshtml
 myproject
 mypy
+mypyc
 namedtuples
 niquests
 noone
