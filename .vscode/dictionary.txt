@@ -3,6 +3,8 @@ anyio
 appdir
 appimage
 appinfo
+archflags
+archs
 asio
 assocs
 asyncio
@@ -21,12 +23,14 @@ corefonts
 coros
 coveragerc
 coverallsapp
+cpython
 ctypes
 dashcam
 dataclasses
 datatable
 datatables
 debugpy
+delocate
 demibold
 docstrings
 doctree
@@ -44,6 +48,7 @@ esbonio
 esync
 excinfo
 extrabold
+extractall
 extralight
 filevers
 flathub
@@ -53,7 +58,9 @@ functools
 genindex
 globaltoc
 handoff
+hashlib
 helv
+hexdigest
 hkcu
 hklm
 hoverxref
@@ -68,11 +75,13 @@ kwargs
 lastrowid
 launchable
 lextudio
+libcrypto
 libera
 libjsonnet
 librsvg
 libsonnet
 linters
+lipo
 logfontw
 manylinux
 mktemp
@@ -129,6 +138,7 @@ regen
 ripgreprc
 rstcheck
 rsvg
+rustup
 sbclaude
 schemafile
 sdist
@@ -137,10 +147,12 @@ setattr
 shellcheck
 shellformat
 shopt
+shutil
 snapcore
 snapcraft
 soupsieve
 sphinxcontrib
+splitlines
 statusline
 syft
 syswow
@@ -159,6 +171,9 @@ udvare
 ultrabold
 undraft
 undrafted
+urllib
+urlopen
+urlretrieve
 vaapi
 vendored
 venv
